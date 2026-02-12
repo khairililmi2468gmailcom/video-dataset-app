@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+package-lock.json
+# (Opsional: package-lock.json biasanya dicommit, tapi kalau mau ignore silakan un-comment baris atas)
+
+# Production Build
+dist/
+build/
+
+# Environment Variables (PENTING: Jangan upload password/rahasia)
+.env
+.env.local
+
+# Backend Temporary Uploads
+# Kita ignore isinya, tapi biarkan foldernya ada
+server/temp_uploads/*
+!server/temp_uploads/.gitkeep
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Editor Directories and Files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Personal Notes
+note.txt
