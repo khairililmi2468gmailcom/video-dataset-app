@@ -15,7 +15,7 @@ Fitur Utama:
 
 Sebelum menjalankan, pastikan di Laptop/PC (Server) sudah terinstall:
 
-1. Node.js (v14 ke atas)
+1. Node.js (v20 ke atas)
 2. SSHPASS (Wajib untuk fitur upload otomatis)
    
    Jika menggunakan Linux (Ubuntu/Debian), install dengan:
@@ -33,7 +33,8 @@ Sebelum menjalankan, pastikan di Laptop/PC (Server) sudah terinstall:
 
 3. Pastikan folder upload sementara tersedia:
 ```bash
-mkdir -p server/temp_uploads```
+mkdir -p server/temp_uploads
+```
 
 
 
